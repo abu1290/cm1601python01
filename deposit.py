@@ -3,6 +3,7 @@
 Contains exactly one function, deposit(balance).
 """
 
+print("On second december i have created a github token")
 
 def deposit(balance):
     """Ask for a deposit amount, add it to balance and return the updated balance."""
